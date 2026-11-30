@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VoxToDoc · Privacy and refunds</title>
+<meta name="robots" content="noindex">
+<style>
+:root{--navy-800:#12294d;--blue-700:#2f5f99;--blue-500:#7399c6;--rule:#d9dee5;--ink:#1a1f2b;--ink-2:#333a47;--ink-muted:#5f6573;--paper:#ffffff;--font-sans:"Helvetica Neue",Helvetica,Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;font-style:normal}
+body{background:var(--paper);color:var(--ink);font:16px/1.6 var(--font-sans);border-top:6px solid var(--blue-500)}
+.wrap{max-width:760px;margin:0 auto;padding:40px 16px 60px}
+a{color:var(--blue-700)}
+h1{font-size:30px;font-weight:500;color:var(--navy-800);margin-bottom:6px}
+.date{color:var(--ink-muted);font-size:14px;margin-bottom:28px;padding-bottom:16px;border-bottom:2px solid var(--blue-500)}
+h2{font-size:18px;color:var(--navy-800);margin:26px 0 8px}
+p,li{color:var(--ink-2);font-size:15px}
+ul{margin:6px 0 0 20px}
+</style>
+</head>
+<body><div class="wrap">
+<p><a href="index.html">&#8592; Back</a></p>
+<h1>Privacy and refunds</h1>
+<p class="date">Last updated 30 November 2026</p>
+
+<h2>Who we are</h2>
+<p>VoxToDoc is a working name for a product in development. It is operated by <span class="js-op"></span>. Contact: <a class="js-mail" href="#"></a>.</p>
+
+<h2>What this page collects today</h2>
+<ul>
+  <li>If you reserve: your email address, the answers you choose to give at checkout, and the payment record. Stripe processes the payment; we do not receive your card details.</li>
+  <li>Page visits, counted without cookies and without identifying you, so we can compare versions of this page.</li>
+</ul>
+
+<h2>Why we use it</h2>
+<p>To hold your reservation, tell you when early access opens, refund you if you ask, and decide which version of the product to build. We do not sell your data and do not use it for advertising profiles.</p>
+
+<h2>Recordings</h2>
+<p>Voice recordings will be used only to produce the document you ask for. They will be processed by speech-recognition and language-model providers acting on our behalf under data-processing terms, which may involve transfer outside your country. Recordings and the documents made from them are deleted from our servers within 24 hours. You are responsible for getting consent from anyone else whose voice you record. We will not use voice to identify people or to infer emotions.</p>
+
+<h2>How long we keep it</h2>
+<p>Reservation data is kept until launch plus 12 months, or deleted sooner on request. Payment records are kept as long as tax law requires.</p>
+
+<h2>Your choices</h2>
+<p>You can ask us at any time to see, correct or delete your data, or to withdraw consent. Email the address above.</p>
+
+<h2>Refunds</h2>
+<p>The USD 1 reservation is refundable in full at any time before launch. Email us from the address you used at checkout and we refund it through Stripe, usually within 5 business days.</p>
+</div>
+<script src="config.js"></script>
+<script>
+(function(){var C=window.VOX_CONFIG||{};
+document.querySelectorAll(".js-op").forEach(function(e){e.textContent=C.operator||"";});
+document.querySelectorAll(".js-mail").forEach(function(e){e.textContent=C.contactEmail||"";e.href="mailto:"+(C.contactEmail||"");});})();
+</script>
+</body></html>
